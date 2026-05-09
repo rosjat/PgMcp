@@ -1,0 +1,16 @@
+services:
+  pg-mcp:
+    build: .
+    container_name: pg-mcp
+    environment:
+      PgMcp__ConnectionString: ${PG_MCP_CONNECTION_STRING:?set PG_MCP_CONNECTION_STRING in .env or the shell}
+      PgMcp__StatementTimeoutSeconds: "30"
+      PgMcp__MaxRows: "1000"
+      PgMcp__MaxBytes: "5242880"
+      PgMcp__Schemas__Allow__0: "public"
+      PgMcp__Schemas__Deny__0: "pg_*"
+      PgMcp__Schemas__Deny__1: "information_schema"
+      # PgMcp__AuthToken: "dev-token"
+      Logging__LogLevel__Default: "Information"
+    ports:
+      - "${PG_MCP_HOST_PORT:-8080}:8080"

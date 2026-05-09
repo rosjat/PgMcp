@@ -1,0 +1,38 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0AB3BF05-4346-4AA6-1389-037BE0695223}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PgMcp", "src\PgMcp\PgMcp.csproj", "{79A91952-BAD0-3924-8D71-E6CC2DFE93BC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PgMcp.Tests", "tests\PgMcp.Tests\PgMcp.Tests.csproj", "{D0DEBF0B-036E-8BC8-AA5D-A082F8509599}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{79A91952-BAD0-3924-8D71-E6CC2DFE93BC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79A91952-BAD0-3924-8D71-E6CC2DFE93BC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79A91952-BAD0-3924-8D71-E6CC2DFE93BC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79A91952-BAD0-3924-8D71-E6CC2DFE93BC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D0DEBF0B-036E-8BC8-AA5D-A082F8509599}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0DEBF0B-036E-8BC8-AA5D-A082F8509599}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0DEBF0B-036E-8BC8-AA5D-A082F8509599}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0DEBF0B-036E-8BC8-AA5D-A082F8509599}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{79A91952-BAD0-3924-8D71-E6CC2DFE93BC} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{D0DEBF0B-036E-8BC8-AA5D-A082F8509599} = {0AB3BF05-4346-4AA6-1389-037BE0695223}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FC150F2F-3D5C-423D-B196-944D6006D82F}
+	EndGlobalSection
+EndGlobal
